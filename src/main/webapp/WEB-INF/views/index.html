@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="#{site.title}">RikkeiMall</title>
+</head>
+<body>
+<h1 th:text="#{menu.hello}">Hello</h1>
+
+<nav class="menu">
+    <span th:text="#{menu.cart}">Cart</span>
+    <span th:text="#{menu.login}">Login</span>
+    <span th:text="#{menu.promotion}">Promotion</span>
+</nav>
+
+<section>
+    <strong th:text="#{menu.language}">Language</strong>
+    <div class="lang-switch">
+        <a class="btn" th:href="@{/(lang='en')}" th:text="#{menu.english}">English</a>
+        <a class="btn" th:href="@{/(lang='ja')}" th:text="#{menu.japanese}">Japanese</a>
+        <a class="btn" th:href="@{/(lang='ko')}" th:text="#{menu.korean}">Korean</a>
+    </div>
+</section>
+</body>
+</html>
